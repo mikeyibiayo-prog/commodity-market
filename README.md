@@ -55,4 +55,4 @@ A combined dashboard table was created in BigQuery to compare:
 - Oil experienced a larger overall price range and was more sensitive to geopolitical and economic events.
 
 ## Author
-Timothy
+Mikey Ibiayo
